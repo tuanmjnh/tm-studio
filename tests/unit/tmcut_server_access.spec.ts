@@ -42,6 +42,16 @@ describe('server authorization policy', () => {
     }
   })
 
+  it('a root role anywhere in the claim list counts', () => {
+    // `jwt.ts` sets `role: roles[0]`, so a hub token listing root second used to
+    // read as plain admin and be refused the AI-management routes.
+    const rootSecond = { role: 'admin', roles: ['admin', 'root'], permissions: [], capabilities: [] }
+    assert.equal(decide('/api/v1/ai/discover', 'POST', rootSecond).allowed, true, 'roles[1] === root must grant root')
+
+    const notRoot = { role: 'admin', roles: ['admin'], permissions: ['media:read'], capabilities: [] }
+    assert.equal(decide('/api/v1/ai/discover', 'POST', notRoot).allowed, false, 'a non-root role list stays denied')
+  })
+
   it('provider discovery is an admin tool, not a workspace feature', () => {
     // The handler performs a server-side fetch to a caller-supplied base URL;
     // without this rule it is an authenticated SSRF proxy.

@@ -1,5 +1,4 @@
-/**
- * The studio server's authorization policy — one function, default-deny.
+/** The studio server's authorization policy — one function, default-deny.
  *
  * Before this file the only server-side check was `auth.ts`: a valid hub JWT
  * for this appId. `rbac.ts` carried `const permissionMap = {}` and looped over
@@ -15,9 +14,12 @@
  * independent of it: a direct `curl` reaches the same verdict.
  */
 
+import { isRootClaims as isRootGrant } from '@tuanmjnh/tm-core'
+
 /** The claims this policy reads. `auth.ts` stores the decoded JWT here. */
 export interface ServerAuth {
   role?: string
+  roles?: string[]
   permissions?: string[]
   capabilities?: string[]
 }
@@ -72,8 +74,12 @@ function claimsOf(auth: ServerAuth | null | undefined): string[] {
 }
 
 export function isRootClaims(auth: ServerAuth | null | undefined): boolean {
-  if (!auth) return false
-  return auth.role === 'root' || claimsOf(auth).includes('*')
+  // `jwt.ts` sets `role: roles[0]`, so a token whose role list holds root in any
+  // position must still count — reading only `role` demoted such a session.
+  // `capabilities` is this app's extra claim slot; it can also carry the wildcard.
+  return isRootGrant(auth)
+    || (Array.isArray(auth?.roles) && auth.roles.includes('root'))
+    || (Array.isArray(auth?.capabilities) && auth.capabilities.includes('*'))
 }
 
 function pathnameOf(path: string): string {
