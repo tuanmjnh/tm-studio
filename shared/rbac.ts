@@ -109,16 +109,6 @@ export function isSystemCapability(capability: string): capability is Capability
   return (SYSTEM_CAPABILITIES as string[]).includes(capability)
 }
 
-/** Full access: permissions contain module `*` with action `*` (e.g. seeded root role). */
-export function isFullAccessRole(permissions?: Array<{ module: string, actions: string[] }> | null): boolean {
-  return (permissions || []).some(p => p.module === '*' && (p.actions.includes('*') || p.actions.length === 0))
-}
-
-/** All routes allowed: allowedRoutes contains `*`. */
-export function hasAllRoutes(allowedRoutes?: string[] | null): boolean {
-  return (allowedRoutes || []).includes('*')
-}
-
 /**
  * Pages that describe how the control plane is wired — app identity, relay
  * configuration, live hub probes. They are read-only for anyone with a
@@ -135,51 +125,18 @@ export function isRootOnlyPath(path: string): boolean {
 }
 
 /**
- * Group flat permission codes (`apps.read`, `apps.logs.read`) back into
- * `{ module, actions }` entries. Split at the FIRST dot only — actions may
- * contain dots (e.g. `logs.read`).
+ * Evaluation lives in `@tuanmjnh/tm-core` so the sidebar, the router guard and
+ * the API answer the same question. Re-exported here because every caller in
+ * this app already imports from `#shared/rbac`; the catalog above stays
+ * app-owned data.
  */
-export function groupFlatPermissions(flat?: string[] | null): Array<{ module: string, actions: string[] }> {
-  const grouped = new Map<string, string[]>()
-  for (const code of flat || []) {
-    const idx = code.indexOf('.')
-    if (idx <= 0) continue
-    const module = code.slice(0, idx)
-    const action = code.slice(idx + 1)
-    const list = grouped.get(module)
-    if (!list) grouped.set(module, [action])
-    else if (!list.includes(action)) list.push(action)
-  }
-  return Array.from(grouped.entries()).map(([module, actions]) => ({ module, actions }))
-}
-
-/** Minimal route info needed to decide access (ARCHITECTURE §5 — explicit permission, never inferred from path). */
-export interface RouteAccessEntry {
-  id: string
-  requiredPermission?: string | null
-}
-
-/**
- * Accessible Routes are CALCULATED from role permissions + route.requiredPermission —
- * never stored as an independent authorization source (ARCHITECTURE §1/§4).
- *
- * - full-access role → `['*']`
- * - route without requiredPermission → accessible within the app (public scope)
- * - route with requiredPermission → accessible iff the role grants that capability
- */
-export function computeAccessibleRouteIds(
-  routes: RouteAccessEntry[],
-  permissions?: Array<{ module: string, actions: string[] }> | null
-): string[] {
-  if (isFullAccessRole(permissions)) return ['*']
-  const caps = new Set<string>()
-  for (const p of permissions || []) {
-    if (p.module === '*') continue
-    for (const a of p.actions) caps.add(`${p.module}.${a}`)
-  }
-  const ids: string[] = []
-  for (const r of routes) {
-    if (!r.requiredPermission || caps.has(r.requiredPermission)) ids.push(r.id)
-  }
-  return ids
-}
+export {
+  LEGACY_PERMISSION_ALIASES,
+  grantsCapability,
+  isFullAccessRole,
+  hasAllRoutes,
+  flattenPermissions,
+  groupFlatPermissions,
+  computeAccessibleRouteIds
+} from '@tuanmjnh/tm-core'
+export type { ModulePermission, RouteAccessEntry } from '@tuanmjnh/tm-core'
