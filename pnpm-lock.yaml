@@ -203,23 +203,23 @@ importers:
         specifier: ^1.0.2
         version: 1.0.3(@nuxt/schema@4.6.4)(confbox@0.2.4)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.141.0)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.45(typescript@6.0.3)))(rolldown@1.2.16)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.16)(rollup@4.68.4)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
       '@tuanmjnh/tm-ai-client':
-        specifier: git+https://github.com/tuanmjnh/tm-platform.git#af5c29e9416cf0b9a4bed1cee4aac28486d30c68&path:/packages/tm-ai-client
-        version: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-ai-client
+        specifier: git+https://github.com/tuanmjnh/tm-platform.git#029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb&path:/packages/tm-ai-client
+        version: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-ai-client
       '@tuanmjnh/tm-core':
-        specifier: git+https://github.com/tuanmjnh/tm-platform.git#af5c29e9416cf0b9a4bed1cee4aac28486d30c68&path:/packages/tm-core
-        version: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-core
+        specifier: git+https://github.com/tuanmjnh/tm-platform.git#029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb&path:/packages/tm-core
+        version: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-core
       '@tuanmjnh/tm-cut-core':
-        specifier: git+https://github.com/tuanmjnh/tm-platform.git#af5c29e9416cf0b9a4bed1cee4aac28486d30c68&path:/packages/tm-cut-core
-        version: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-cut-core
+        specifier: git+https://github.com/tuanmjnh/tm-platform.git#029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb&path:/packages/tm-cut-core
+        version: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-cut-core
       '@tuanmjnh/tm-hub-client':
-        specifier: git+https://github.com/tuanmjnh/tm-platform.git#af5c29e9416cf0b9a4bed1cee4aac28486d30c68&path:/packages/tm-hub-client
-        version: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-hub-client
+        specifier: git+https://github.com/tuanmjnh/tm-platform.git#029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb&path:/packages/tm-hub-client
+        version: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-hub-client
       '@tuanmjnh/tm-mongo':
-        specifier: git+https://github.com/tuanmjnh/tm-platform.git#af5c29e9416cf0b9a4bed1cee4aac28486d30c68&path:/packages/tm-mongo
-        version: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-mongo
+        specifier: git+https://github.com/tuanmjnh/tm-platform.git#029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb&path:/packages/tm-mongo
+        version: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-mongo
       '@tuanmjnh/tm-ui':
-        specifier: git+https://github.com/tuanmjnh/tm-platform.git#af5c29e9416cf0b9a4bed1cee4aac28486d30c68&path:/packages/tm-ui
-        version: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-ui(@he-tree/vue@2.10.1(vue@3.5.45(typescript@6.0.3)))(@nuxt/ui@4.12.2(45562d28b7633303cfd9603c3a8dcc0d))(@tuanmjnh/tm-core@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-core)(@vueuse/core@15.0.0(vue@3.5.45(typescript@6.0.3)))(sortablejs@1.15.7)(vue@3.5.45(typescript@6.0.3))
+        specifier: git+https://github.com/tuanmjnh/tm-platform.git#029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb&path:/packages/tm-ui
+        version: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-ui(@he-tree/vue@2.10.1(vue@3.5.45(typescript@6.0.3)))(@nuxt/ui@4.12.2(45562d28b7633303cfd9603c3a8dcc0d))(@tuanmjnh/tm-core@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-core)(@vueuse/core@15.0.0(vue@3.5.45(typescript@6.0.3)))(sortablejs@1.15.7)(vue@3.5.45(typescript@6.0.3))
       '@vueuse/core':
         specifier: ^15.0.0
         version: 15.0.0(vue@3.5.45(typescript@6.0.3))
@@ -3094,28 +3094,28 @@ packages:
       y-protocols: ^1.0.1
       yjs: ^13.6.13
 
-  '@tuanmjnh/tm-ai-client@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-ai-client':
-    resolution: {gitHosted: true, integrity: sha512-adlv7iQTQsRS3NhF68pSnbkcWdgzV2Nl3LpZNVPUjiPz4QdTZLmOFtt20lJbCkuMkJ9nI6x0RTyABcFvxpCG1Q==, path: /packages/tm-ai-client, tarball: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68}
+  '@tuanmjnh/tm-ai-client@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-ai-client':
+    resolution: {gitHosted: true, integrity: sha512-1NvabvDFVU+aJOc3uSuz/P7K6P9pPd2nUm5/P9VWoOJkJqHlWLAiat+v23pjYkkghuff+RPNAeP9+hoquEJipQ==, path: /packages/tm-ai-client, tarball: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb}
     version: 0.4.2
 
-  '@tuanmjnh/tm-core@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-core':
-    resolution: {gitHosted: true, integrity: sha512-adlv7iQTQsRS3NhF68pSnbkcWdgzV2Nl3LpZNVPUjiPz4QdTZLmOFtt20lJbCkuMkJ9nI6x0RTyABcFvxpCG1Q==, path: /packages/tm-core, tarball: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68}
+  '@tuanmjnh/tm-core@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-core':
+    resolution: {gitHosted: true, integrity: sha512-1NvabvDFVU+aJOc3uSuz/P7K6P9pPd2nUm5/P9VWoOJkJqHlWLAiat+v23pjYkkghuff+RPNAeP9+hoquEJipQ==, path: /packages/tm-core, tarball: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb}
     version: 0.2.0
 
-  '@tuanmjnh/tm-cut-core@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-cut-core':
-    resolution: {gitHosted: true, integrity: sha512-adlv7iQTQsRS3NhF68pSnbkcWdgzV2Nl3LpZNVPUjiPz4QdTZLmOFtt20lJbCkuMkJ9nI6x0RTyABcFvxpCG1Q==, path: /packages/tm-cut-core, tarball: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68}
+  '@tuanmjnh/tm-cut-core@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-cut-core':
+    resolution: {gitHosted: true, integrity: sha512-1NvabvDFVU+aJOc3uSuz/P7K6P9pPd2nUm5/P9VWoOJkJqHlWLAiat+v23pjYkkghuff+RPNAeP9+hoquEJipQ==, path: /packages/tm-cut-core, tarball: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb}
     version: 0.1.3
 
-  '@tuanmjnh/tm-hub-client@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-hub-client':
-    resolution: {gitHosted: true, integrity: sha512-adlv7iQTQsRS3NhF68pSnbkcWdgzV2Nl3LpZNVPUjiPz4QdTZLmOFtt20lJbCkuMkJ9nI6x0RTyABcFvxpCG1Q==, path: /packages/tm-hub-client, tarball: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68}
+  '@tuanmjnh/tm-hub-client@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-hub-client':
+    resolution: {gitHosted: true, integrity: sha512-1NvabvDFVU+aJOc3uSuz/P7K6P9pPd2nUm5/P9VWoOJkJqHlWLAiat+v23pjYkkghuff+RPNAeP9+hoquEJipQ==, path: /packages/tm-hub-client, tarball: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb}
     version: 1.2.3
 
-  '@tuanmjnh/tm-mongo@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-mongo':
-    resolution: {gitHosted: true, integrity: sha512-adlv7iQTQsRS3NhF68pSnbkcWdgzV2Nl3LpZNVPUjiPz4QdTZLmOFtt20lJbCkuMkJ9nI6x0RTyABcFvxpCG1Q==, path: /packages/tm-mongo, tarball: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68}
+  '@tuanmjnh/tm-mongo@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-mongo':
+    resolution: {gitHosted: true, integrity: sha512-1NvabvDFVU+aJOc3uSuz/P7K6P9pPd2nUm5/P9VWoOJkJqHlWLAiat+v23pjYkkghuff+RPNAeP9+hoquEJipQ==, path: /packages/tm-mongo, tarball: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb}
     version: 0.1.1
 
-  '@tuanmjnh/tm-ui@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-ui':
-    resolution: {gitHosted: true, integrity: sha512-adlv7iQTQsRS3NhF68pSnbkcWdgzV2Nl3LpZNVPUjiPz4QdTZLmOFtt20lJbCkuMkJ9nI6x0RTyABcFvxpCG1Q==, path: /packages/tm-ui, tarball: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68}
+  '@tuanmjnh/tm-ui@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-ui':
+    resolution: {gitHosted: true, integrity: sha512-1NvabvDFVU+aJOc3uSuz/P7K6P9pPd2nUm5/P9VWoOJkJqHlWLAiat+v23pjYkkghuff+RPNAeP9+hoquEJipQ==, path: /packages/tm-ui, tarball: https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb}
     version: 0.3.0
     peerDependencies:
       '@he-tree/vue': ^2.10.1
@@ -10707,20 +10707,20 @@ snapshots:
       y-protocols: 1.0.7(yjs@13.6.33)
       yjs: 13.6.33
 
-  '@tuanmjnh/tm-ai-client@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-ai-client': {}
+  '@tuanmjnh/tm-ai-client@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-ai-client': {}
 
-  '@tuanmjnh/tm-core@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-core': {}
+  '@tuanmjnh/tm-core@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-core': {}
 
-  '@tuanmjnh/tm-cut-core@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-cut-core': {}
+  '@tuanmjnh/tm-cut-core@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-cut-core': {}
 
-  '@tuanmjnh/tm-hub-client@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-hub-client': {}
+  '@tuanmjnh/tm-hub-client@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-hub-client': {}
 
-  '@tuanmjnh/tm-mongo@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-mongo': {}
+  '@tuanmjnh/tm-mongo@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-mongo': {}
 
-  '@tuanmjnh/tm-ui@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-ui(@he-tree/vue@2.10.1(vue@3.5.45(typescript@6.0.3)))(@nuxt/ui@4.12.2(45562d28b7633303cfd9603c3a8dcc0d))(@tuanmjnh/tm-core@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-core)(@vueuse/core@15.0.0(vue@3.5.45(typescript@6.0.3)))(sortablejs@1.15.7)(vue@3.5.45(typescript@6.0.3))':
+  '@tuanmjnh/tm-ui@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-ui(@he-tree/vue@2.10.1(vue@3.5.45(typescript@6.0.3)))(@nuxt/ui@4.12.2(45562d28b7633303cfd9603c3a8dcc0d))(@tuanmjnh/tm-core@https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-core)(@vueuse/core@15.0.0(vue@3.5.45(typescript@6.0.3)))(sortablejs@1.15.7)(vue@3.5.45(typescript@6.0.3))':
     dependencies:
       '@he-tree/vue': 2.10.1(vue@3.5.45(typescript@6.0.3))
-      '@tuanmjnh/tm-core': https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/af5c29e9416cf0b9a4bed1cee4aac28486d30c68#path:/packages/tm-core
+      '@tuanmjnh/tm-core': https://codeload.github.com/tuanmjnh/tm-platform/tar.gz/029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb#path:/packages/tm-core
       '@vueuse/core': 15.0.0(vue@3.5.45(typescript@6.0.3))
       sortablejs: 1.15.7
       vue: 3.5.45(typescript@6.0.3)
